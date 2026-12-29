@@ -1,0 +1,53 @@
+Star's Melody · 星之鸣奏 — NOTICE
+==================================
+
+Unofficial fan theme for DeepSeek Harness. Not affiliated with, sponsored by,
+or endorsed by Tencent, TiMi Studio Group, or Honor of Kings.
+
+ARTWORK IS NOT MIT-LICENSED
+---------------------------
+The user supplied an official Yang Yuhuan "Star's Melody" wallpaper and the
+official CG video for this theme. Copyright in that artwork remains with its
+original rights holders. It is NOT licensed under MIT.
+
+The project owner confirmed on 2026-12-28 that authorization for public
+distribution of the artwork is not an issue. This notice does not restate the
+terms of that permission; those remain with the project owner and the
+applicable rights holders. The MIT license covers only the theme's source
+code, documentation and configuration.
+
+Assets derived from the user-supplied material:
+- icon.png — square crop of the supplied wallpaper (plugin icon).
+- artwork/yuhuan-wallpaper.webp — the supplied wallpaper (reference only).
+- artwork/hero-mark.webp — downsized wallpaper crop (old brand mark, alternate).
+- artwork/hero-mark-hok.webp — Honor of Kings emblem only (no wordmark) cut from
+  the CG official logo at 00:19.7, recoloured gold on a deep-indigo disc
+  (current hero brand mark).
+- artwork/cg-hero-eye-0019.webp — CG at 00:19.7, current opening hero.
+- artwork/cg-hero-0032.webp — CG at 00:32.5, alternate hero.
+- artwork/cg-active-0048.webp — CG at 00:48.5, current active-chat stage.
+- artwork/cg-active-0035.webp — CG at 00:35.0, alternate active-chat stage.
+- artwork/star-core.webp — CG 00:43.5 star-core orb (send / stop control).
+- artwork/nebula-sidebar.webp — CG 00:05 nebula crop (sidebar substrate).
+- artwork/nebula-square.webp — CG 00:05 nebula crop (user-message substrate).
+- artwork/gold-halo.webp — CG 01:17 concentric gold ring, alpha-feathered for
+  the composer halo.
+- docs/preview.svg — a concept composite using the CG frames above; not a
+  runtime screenshot.
+
+Resized/WebP copies are embedded in client.js as data URIs. The theme makes no
+network requests and has no external asset dependency.
+
+CODE
+----
+The theme code (client.js, index.js, tests, documentation and configuration)
+is licensed under MIT; see LICENSE. It was developed from the author's own
+earlier abstract Star's Melody skin and from visual analysis of the
+user-supplied CG.
+
+VERIFICATION / THIRD-PARTY NAMES
+--------------------------------
+Honor of Kings, TiMi and related marks belong to their rights holders and are
+named only to describe the fan theme. Reference pages (not bundled):
+- https://pvp.qq.com/coming/v2/skins/0131-xzmzyyh.shtml
+- https://pvp.qq.com/v/detail.shtml?G_Biz=18&tid=886837

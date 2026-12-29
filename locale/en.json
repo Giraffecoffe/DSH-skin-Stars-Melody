@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Star's Melody",
+    "description": "Star's Melody · Yang Yuhuan: a dark, immersive unofficial character theme for the DeepSeek Harness Web UI. The hero is the static CG 00:19.7 eye close-up; active chat is the static CG 00:48.5 star-core close-up (both screens are stills, with no video or animation). Includes an unboxed gradient title, champagne-gold Honor of Kings emblem badge, star-core send/stop control, golden-ring composer halo, and nebula sidebar/user-bubble textures. Toggle Immersive / Reading from the composer's left tool row: Immersive has no panel and uses a dark text shadow; Reading adds a 0.60 light glass plate with 14px blur. Chat text 18px / code 15px / terminal 16px. Always dark; enable or disable the plugin from DSH's Plugins page; disabling restores the original UI. Makes no network requests, no model calls and no host-settings changes. Unofficial; includes user-supplied official Honor of Kings artwork whose copyright remains with its owners and is outside the MIT license.",
+    "detail": "docs/DETAIL.md"
+  }
+}
