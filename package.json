@@ -1,7 +1,7 @@
 {
   "name": "dsh-skin-star-symphony",
   "version": "1.2.0",
-  "description": "Star's Melody 1.2.0: a dark, immersive Yang Yuhuan character theme for the DeepSeek Harness Web UI. Both screens are static as in the original theme: the hero is the CG 00:19.7 eye-close still and active chat uses the 00:48.5 star-core close-up. All hero video motion from 1.0.6–1.0.9 and all active-conversation motion from 1.1.0–1.1.3 were removed; 1.2.0 restores the 1.0.5 implementation and keeps 1.0.4's content type scale (text 18px, code 15px, terminal 16px), the Immersive/Reading mode, reduced-motion handling and the DSH ^0.4.0-rc.1 compatibility range.",
+  "description": "Star's Melody 1.2.0: a dark, immersive Yang Yuhuan character theme for the DeepSeek Harness Web UI. Both screens are static as in the original theme: the hero is the CG 00:19.7 eye-close still and active chat uses the 00:48.5 star-core close-up. All hero video motion from 1.0.6–1.0.9 and all active-conversation motion from 1.1.0–1.1.3 were removed; 1.2.0 restores the 1.0.5 implementation and keeps 1.0.4's content type scale (text 18px, code 15px, terminal 16px), the Immersive/Reading mode, reduced-motion handling and the DSH ^0.4.0-rc.1 compatibility range. Unofficial fan theme based on modified official Honor of Kings CG/wallpaper; artwork copyright remains with Tencent, TiMi, Honor of Kings and their rights holders, outside MIT. For personal use and hobby sharing only; commercial use, sale, resale and paid distribution are prohibited.",
   "icon": "icon.png",
   "type": "module",
   "exports": {

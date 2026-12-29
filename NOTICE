@@ -1,28 +1,59 @@
 Star's Melody · 星之鸣奏 — NOTICE
 ==================================
 
-Unofficial fan theme for DeepSeek Harness. Not affiliated with, sponsored by,
-or endorsed by Tencent, TiMi Studio Group, or Honor of Kings.
+UNOFFICIAL FAN PROJECT — PERSONAL USE / NON-COMMERCIAL
+------------------------------------------------------
+This is an unofficial fan theme for DeepSeek Harness. It was created by
+the author for personal use and hobby sharing only, is non-commercial,
+and is not affiliated with, sponsored by, endorsed by, or authorized by
+Tencent, TiMi Studio Group, Honor of Kings, or any of their affiliates.
+Honor of Kings, TiMi and related names and marks belong to their rights
+holders and are used only to describe the theme and its sources.
 
-ARTWORK IS NOT MIT-LICENSED
----------------------------
-The user supplied an official Yang Yuhuan "Star's Melody" wallpaper and the
-official CG video for this theme. Copyright in that artwork remains with its
-original rights holders. It is NOT licensed under MIT.
+The author does not offer any paid version, paid installation, or
+commercial license. Selling, reselling, paywalled or paid distribution,
+charging for installation, advertising, or any other commercial
+exploitation of the artwork, preview images, or the theme incorporating
+them is strictly prohibited. Nothing in this project grants any right to
+use the artwork, character images, or game marks for a commercial
+purpose. The author's intent is personal use and non-commercial sharing
+among hobbyists only.
 
-The project owner confirmed on 2026-12-28 that authorization for public
-distribution of the artwork is not an issue. This notice does not restate the
-terms of that permission; those remain with the project owner and the
-applicable rights holders. The MIT license covers only the theme's source
-code, documentation and configuration.
+ARTWORK — COPYRIGHT REMAINS WITH ITS OWNERS; NOT MIT-LICENSED
+-------------------------------------------------------------
+All character artwork in this theme is based on official Honor of Kings
+CG and wallpaper for Yang Yuhuan's "Star's Melody" skin. It was modified
+for this theme by cropping, resizing, compressing, color grading,
+feathering, and WebP encoding. Copyright, trademark and other rights in
+that artwork belong to Tencent, TiMi Studio Group, Honor of Kings and/or
+their respective rights holders. The theme author claims no ownership of
+that artwork, does not license it, and does not grant any commercial
+rights in it.
 
-Assets derived from the user-supplied material:
-- icon.png — square crop of the supplied wallpaper (plugin icon).
-- artwork/yuhuan-wallpaper.webp — the supplied wallpaper (reference only).
-- artwork/hero-mark.webp — downsized wallpaper crop (old brand mark, alternate).
-- artwork/hero-mark-hok.webp — Honor of Kings emblem only (no wordmark) cut from
-  the CG official logo at 00:19.7, recoloured gold on a deep-indigo disc
-  (current hero brand mark).
+The MIT license in LICENSE covers the theme's source code, documentation
+and configuration only. It does NOT cover the artwork, such as official
+CG frames, wallpapers, character images, game marks, icons, or any
+modified version derived from them. The artwork is NOT licensed under
+MIT. Any commercial use of the artwork requires authorization from the
+relevant rights holders. Copies of the resized/WebP artwork embedded in
+client.js as data URIs remain artwork and are likewise excluded from MIT.
+
+If a rights holder considers any content in this project inappropriate
+or infringing, please contact the maintainer via the repository Issues:
+https://github.com/Giraffecoffe/DSH-skin-Star-s-Melody/issues
+The maintainer will remove, replace, or stop distributing the relevant
+material after verification.
+
+Assets based on Honor of Kings CG / wallpaper:
+- icon.png — square crop of the Honor of Kings "Star's Melody" wallpaper
+  (plugin icon).
+- artwork/yuhuan-wallpaper.webp — the "Star's Melody" wallpaper
+  (reference only).
+- artwork/hero-mark.webp — downsized wallpaper crop (old brand mark,
+  alternate).
+- artwork/hero-mark-hok.webp — Honor of Kings emblem only (no wordmark)
+  cut from the CG official logo at 00:19.7, recolored gold on a
+  deep-indigo disc (current hero brand mark).
 - artwork/cg-hero-eye-0019.webp — CG at 00:19.7, current opening hero.
 - artwork/cg-hero-0032.webp — CG at 00:32.5, alternate hero.
 - artwork/cg-active-0048.webp — CG at 00:48.5, current active-chat stage.
@@ -30,24 +61,27 @@ Assets derived from the user-supplied material:
 - artwork/star-core.webp — CG 00:43.5 star-core orb (send / stop control).
 - artwork/nebula-sidebar.webp — CG 00:05 nebula crop (sidebar substrate).
 - artwork/nebula-square.webp — CG 00:05 nebula crop (user-message substrate).
-- artwork/gold-halo.webp — CG 01:17 concentric gold ring, alpha-feathered for
-  the composer halo.
-- docs/preview.svg — a concept composite using the CG frames above; not a
-  runtime screenshot.
+- artwork/gold-halo.webp — CG 01:17 concentric gold ring, alpha-feathered
+  for the composer halo.
+- docs/preview.svg — runtime screenshot of a new default-workspace
+  conversation (static CG 00:19.7 hero).
+- docs/preview-content.webp — runtime screenshot of a default-workspace
+  conversation (static CG 00:48.5 active-chat stage).
 
-Resized/WebP copies are embedded in client.js as data URIs. The theme makes no
-network requests and has no external asset dependency.
+Resized/WebP copies are embedded in client.js as data URIs. The theme
+makes no network requests and has no external asset dependency.
 
 CODE
 ----
-The theme code (client.js, index.js, tests, documentation and configuration)
-is licensed under MIT; see LICENSE. It was developed from the author's own
-earlier abstract Star's Melody skin and from visual analysis of the
-user-supplied CG.
+The theme code (client.js, index.js, tests, documentation and
+configuration) is licensed under MIT; see LICENSE. It was developed from
+the author's own earlier abstract Star's Melody skin and from visual
+analysis of the Honor of Kings CG. MIT covers only the code,
+documentation and configuration, not the artwork or third-party rights.
 
 VERIFICATION / THIRD-PARTY NAMES
 --------------------------------
-Honor of Kings, TiMi and related marks belong to their rights holders and are
-named only to describe the fan theme. Reference pages (not bundled):
+Honor of Kings, TiMi and related marks belong to their rights holders and
+are named only to describe the fan theme. Reference pages (not bundled):
 - https://pvp.qq.com/coming/v2/skins/0131-xzmzyyh.shtml
 - https://pvp.qq.com/v/detail.shtml?G_Biz=18&tid=886837

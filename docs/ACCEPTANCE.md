@@ -11,9 +11,14 @@ screens. The 1.0.6 CSS/WebP motion attempt, the 1.0.7–1.0.9 hero videos,
 the 1.1.0–1.1.2 active loops, the unreleased 1.1.3 hair + blink attempt and
 the 1.1.3 static-active-only restore were never published; 1.2.0 removes
 all video motion and restores the 1.0.5 implementation for both screens.
-The project owner confirmed on 2026-12-28 that artwork authorization is not
-an issue; earlier statements below describing artwork authorization as
-unresolved are superseded (the artwork still is not MIT-licensed).
+Earlier statements below about artwork authorization, permission, or an
+owner confirmation are withdrawn and superseded by this notice: all
+artwork is based on modified official Honor of Kings CG/wallpaper whose
+copyright and other rights remain with Tencent, TiMi Studio Group, Honor
+of Kings and/or their rights holders. The artwork is not MIT-licensed.
+This is a non-commercial fan project for personal use and hobby sharing;
+commercial use, sale, resale and paid distribution are prohibited. See
+NOTICE.
 
 ## 1.2.0 addendum — both screens restored to the original static theme (2026-12-29)
 
@@ -67,11 +72,13 @@ superseded and not used in the final listing previews. Raw evidence:
 `verification/listing-1.2.0-hero.png` and
 `verification/listing-1.2.0-content.png` (contain the session UI; not
 distributed). Reading-mode click remains covered by the packaged test only.
-The English display title is the official **Star's Melody** (zh: 星之鸣奏); the
+The English display title is **Star's Melody** (zh: 星之鸣奏); the
 technical package name and ModuleLoader ID remain `dsh-skin-star-symphony`.
 The distribution decision is **GitHub only** (repository + Releases): no npm
-publish and no plugin-market submission; nothing has been pushed to GitHub
-yet. Artwork stays outside MIT.
+publish and no plugin-market submission. The GitHub Release is kept as a
+draft awaiting the project owner's own Publish action. The artwork stays
+outside MIT and is not licensed for commercial use, sale, resale or paid
+distribution.
 
 ## 1.1.3 addendum — active conversation restored to the original static still (2026-12-28)
 
@@ -942,9 +949,8 @@ bundles `@deepseek-ai/dsh-linear`, `@deepseek-ai/dsh-notion` and
 this follow-up.
 
 **Release materials prepared (2026-12-28; nothing published).** After the
-project owner confirmed that artwork authorization is not an issue and chose
-to prepare publication without releasing yet, the NOTICE, package READMEs and
-this report were updated to record that confirmation. Author-side release
+project owner chose to prepare publication without releasing yet, the NOTICE,
+package READMEs and this report were prepared. Author-side release
 tooling was added outside the package: `scripts/release.mjs` (check / prepare
 / guarded publish), with `release/PUBLISHING.md` describing first npm
 publication, marketplace listing and later click-to-update releases. The
@@ -1068,7 +1074,7 @@ overflow); all three rows are below the eye line.
 
 ## Remaining risks
 
-- **Artwork licensing:** official CG frames, wallpaper and Honor of Kings marks are not MIT-licensed. The project owner confirmed on 2026-12-28 that authorization for public distribution is not an issue; the specific permission terms remain with the project owner and rights holders. The MIT license covers only code, documentation and configuration.
+- **Artwork rights:** official CG frames, wallpaper, Honor of Kings marks and the modified artwork derived from them are not MIT-licensed. Copyright and other rights remain with Tencent, TiMi Studio Group, Honor of Kings and/or their rights holders. This is a non-commercial fan project for personal use and hobby sharing; commercial use, sale, resale and paid distribution are prohibited. The MIT license covers only code, documentation and configuration.
 - **DSH internals:** styling depends on compiled class names and slots; these were re-checked on 0.4.0-rc.1 for 1.0.5 (`docs/COMPATIBILITY.md`), but future DSH builds can rename them and break the look or detach styling.
 - **Unverified real UI:** the active-conversation theme and the 1.0.7 hero opening (closed → half-open → open → static) were verified in the real DSH 0.4.0-rc.1 window at 1637×903; the responsive numbers still come from the headless fixture, and the reading toggle has not been clicked in the real UI. A real-window toggle check is still desirable.
 - **Reading contrast is simulated:** 0.60 glass + 14px blur gave ~5.56:1 minimum over the 00:48.5 frame in the pixel simulation on a 999px-wide layout; actual fonts, text zoom and future DSH rendering can differ.
