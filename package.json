@@ -1,7 +1,7 @@
 {
   "name": "dsh-skin-star-symphony",
   "version": "1.2.0",
-  "description": "Star's Melody · an unofficial dark Yang Yuhuan theme for DeepSeek Harness with two static CG screens and an Immersive/Reading toggle. Personal use only.",
+  "description": "Star's Melody · an unofficial dark Yang Yuhuan theme for DeepSeek Harness, based on Honor of Kings, with a starry sky, two static CG screens and an Immersive/Reading toggle. Personal use only.",
   "icon": "icon.png",
   "type": "module",
   "exports": {
