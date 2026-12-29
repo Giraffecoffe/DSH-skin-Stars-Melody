@@ -74,11 +74,11 @@ superseded and not used in the final listing previews. Raw evidence:
 distributed). Reading-mode click remains covered by the packaged test only.
 The English display title is **Star's Melody** (zh: 星之鸣奏); the
 technical package name and ModuleLoader ID remain `dsh-skin-star-symphony`.
-The distribution decision is **GitHub only** (repository + Releases): no npm
-publish and no plugin-market submission. The GitHub Release is kept as a
-draft awaiting the project owner's own Publish action. The artwork stays
-outside MIT and is not licensed for commercial use, sale, resale or paid
-distribution.
+The distribution channels are GitHub (repository + Releases) and the DSH
+plugin market (dsh-market, via the awesome-dsh-plugin catalog); there is no
+npm publish. The GitHub Release is kept as a draft awaiting the project
+owner's own Publish action. The artwork stays outside MIT and is not
+licensed for commercial use, sale, resale or paid distribution.
 
 ## 1.1.3 addendum — active conversation restored to the original static still (2026-12-28)
 

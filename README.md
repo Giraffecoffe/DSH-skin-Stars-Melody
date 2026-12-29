@@ -17,17 +17,12 @@
 
 ## 安装
 
-- **只发布在 GitHub**：不发布到 npm，也不提交插件市场 / dshmarket。
-- **推荐（Git 源，可更新）**：在 DSH 的 **插件 → 添加插件** 填入 `https://github.com/Giraffecoffe/DSH-skin-Star-s-Melody`，并固定到一个**完整 40 位 commit**（例如 `github:Giraffecoffe/DSH-skin-Star-s-Melody#<40位commit>` 或 `git+https://github.com/Giraffecoffe/DSH-skin-Star-s-Melody.git#<40位commit>`，具体格式以 DSH 插件页实际支持为准）。DSH 的插件管理器对固定在完整 commit 的 Git 源提供更新通道；只写分支、标签或版本范围不是可更新形式。后续发布新 commit 后，在插件页更新到新 commit 即可。
-- **手动（无自动更新）**：从 [Releases](https://github.com/Giraffecoffe/DSH-skin-Star-s-Melody/releases) 下载 `dsh-skin-star-symphony-1.2.0.zip`（或 `.tgz`），解压后在 **插件 → 添加插件** 填入解压目录。以后更新需重新下载并替换。
 - 本地发布包的技术包名：`dsh-skin-star-symphony`；入口：`cordis.patch.yml` + `client.js`。英文展示名为 **Star's Melody**（中文名星之鸣奏）。
 - 自动化测试：在本目录运行 `node --test test/star-symphony.test.mjs`（只依赖 Node 内置模块；当前 Node 24.22.3）。
 
 ## 兼容性
 
 - 当前构建与验证环境：**DSH 0.4.0-rc.1**（`engines.dsh: ^0.4.0-rc.1`）；1.0.2–1.0.4 的记录基于 DSH 0.3.0-rc.5。
-- 样式依赖 DSH 的 `theme`、`slots` 以及若干 data 属性 / 编译类名；slot 与类名清单见 [docs/COMPATIBILITY.md](docs/COMPATIBILITY.md)。已在 0.4.0-rc.1 中重新启用并确认两个 slot 为 active；新版本仍可能改动这些内部名称，升级后需要重新验证。
-- 已在真实 DSH 0.4.0-rc.1 窗口确认主题在活跃对话中生效（截图含当前会话内容，不随公开发布候选分发），并于 2026-12-29 在**默认工作区**新开会话制作两张展示图：`docs/preview.svg` 为 hero（静态 00:19.7 大眼睛、无视频），`docs/preview-content.webp` 为内容页（静态 00:48.5 星核近景 + 提问「你今天过得怎么样？」、真实回复与输入台）；均裁去侧栏/顶栏并遮去无关挂件，未出现其他工作区、文件路径或 dsh皮肤 工作区。阅读切换的实机点击等未验证范围详见 [docs/ACCEPTANCE.md](docs/ACCEPTANCE.md)。 **1.2.0 已移除全部视频动效**，`client.js` 与 1.0.5 逐字节一致（无 `<video>`/`.mp4`）；热重载后只读复核对话页为静态 00:48.5 星核近景，随包测试 7/7。
 
 ## 文件
 
