@@ -925,8 +925,9 @@ remained enabled with no `error`, and the 7/7 test suite passed again.
 Still not verified in a real 0.4.0-rc.1 window: the blank-session hero
 rendering after the upgrade, an actual click of the reading toggle, and the
 four-viewport fixture (theme CSS is unchanged; the fixture recorded below was
-built from 0.3.0-rc.5 rules). The artwork authorization is confirmed by the
-project owner (2026-12-28); the artwork remains non-MIT-licensed.
+built from 0.3.0-rc.5 rules). The artwork remains based on official Honor of
+Kings CG/wallpaper, is not MIT-licensed, and is not licensed for commercial
+use or sale; see NOTICE.
 
 **Separate plugins upgraded (2026-12-28, profile only).** Five other profile
 bundles that still pinned 0.3.0-rc.5 and reported `incompatible-version` were
