@@ -15,7 +15,7 @@
 
 ## 安装
 
-在 DSH 插件市场搜索「星之鸣奏」，也可以从 [GitHub 仓库](https://github.com/Giraffecoffe/DSH-skin-Star-s-Melody)安装。
+在 DSH 插件市场搜索「星之鸣奏」，也可以从 [GitHub 仓库](https://github.com/Giraffecoffe/DSH-skin-Stars-Melody)安装。
 
 技术包名是 `dsh-skin-star-symphony`，英文展示名是 **Star's Melody**。
 

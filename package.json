@@ -53,13 +53,13 @@
   "engines": {
     "dsh": "^0.4.0-rc.1"
   },
-  "homepage": "https://github.com/Giraffecoffe/DSH-skin-Star-s-Melody#readme",
+  "homepage": "https://github.com/Giraffecoffe/DSH-skin-Stars-Melody#readme",
   "repository": {
     "type": "git",
-    "url": "https://github.com/Giraffecoffe/DSH-skin-Star-s-Melody.git"
+    "url": "https://github.com/Giraffecoffe/DSH-skin-Stars-Melody.git"
   },
   "bugs": {
-    "url": "https://github.com/Giraffecoffe/DSH-skin-Star-s-Melody/issues"
+    "url": "https://github.com/Giraffecoffe/DSH-skin-Stars-Melody/issues"
   },
   "scripts": {
     "test": "node --test test/star-symphony.test.mjs"
