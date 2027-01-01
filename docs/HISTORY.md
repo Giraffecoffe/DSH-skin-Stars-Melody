@@ -2,7 +2,7 @@
 
 一套给 DeepSeek Harness（DSH）使用的暗色主题。画面取自杨玉环「星之鸣奏」CG，整体以深蓝和金色为主，首页与对话页各有一张静态背景。
 
-![首页预览](docs/preview.svg)
+![首页预览](docs/preview-hero.webp)
 ![对话页预览](docs/preview-content.webp)
 
 ## 主题特点
